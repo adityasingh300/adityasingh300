@@ -47,7 +47,7 @@
 
 ### 💼 Professional Profiles
 - **Portfolio Website:** [aditya-kumar-portfolios.netlify.app](https://aditya-kumar-portfolios.netlify.app/)
-- **GitHub (22+ Projects):** [github.com/adityasingh300](https://github.com/adityasingh300)
+- **GitHub (23+ Projects):** [github.com/adityasingh300](https://github.com/adityasingh300)
 - **LinkedIn:** [linkedin.com/in/aditya-kumar6](https://www.linkedin.com/in/aditya-kumar6/)
 - **Microsoft Learn Profile:** [learn.microsoft.com/en-in/users/adityakumar-8885](https://learn.microsoft.com/en-in/users/adityakumar-8885/)
 
@@ -57,7 +57,8 @@
 ### 🌐 Live Products & Direct Contact
 - **ISLens (Google Play Store):** [Install on Google Play](https://play.google.com/store/apps/details?id=com.islvision.islens)
 - **Monza Holidays (Live Web App):** [manzaholidays.netlify.app](https://manzaholidays.netlify.app/)
-- **Fraud Detection Dashboard:** [Streamlit Live App](https://transactional-fraud-detection-analysis.streamlit.app/)
+- **CreditRisk AI — Loan Default Risk:** [loan-default-risk-predictions.streamlit.app](https://loan-default-risk-predictions.streamlit.app/)
+- **Fraud Detection Dashboard:** [transactional-fraud-detection-analysis.streamlit.app](https://transactional-fraud-detection-analysis.streamlit.app/)
 - **Direct Email:** [singh.adityakumar8318@gmail.com](mailto:singh.adityakumar8318@gmail.com) · **Phone:** `+91-8318384419`
 
 </td>
@@ -176,11 +177,12 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 
 ---
 
-## 📌 Featured Projects (22 Repositories)
+## 📌 Featured Projects (23 Repositories)
 
 | Project | Stack | Highlights |
 |---------|-------|------------|
 | [**ISLens**](https://github.com/adityasingh300/ISLens) · ([Play Store](https://play.google.com/store/apps/details?id=com.islvision.islens)) | `Android` · `TFLite` · `MediaPipe` · `LSTM` | Real-time 26-sign ISL recognition, 58-language TTS & Companion Web Studio |
+| [**CreditRisk AI — Loan Default Risk**](https://github.com/adityasingh300/loan-default-risk-prediction) · ([Live](https://loan-default-risk-predictions.streamlit.app/)) | `Python` · `SQLite` · `scikit-learn` · `Streamlit` | 36.3K LendingClub loans, calibrated risk scoring, 8-page dashboard & 25/25 tests |
 | [**AI Research Assistant**](https://github.com/adityasingh300/AI-Research-Assistant) | `Python` · `Starlette` · `Next.js 15` · `LangGraph` | 4-agent RAG pipeline (Research, Summarizer, Critic, Editor) + SQLite memory |
 | [**Financial RAG System**](https://github.com/adityasingh300/financial-rag-system) | `Python` · `Starlette` · `React 19` · `SQLite` | Multi-agent filing analyzer with telemetry, Langfuse & offline RAG fallback |
 | [**Resume Screening RAG**](https://github.com/adityasingh300/Resume-Screening-RAG-Pipeline) | `Python` · `RAG Fusion` · `RRF` · `FAISS` | Hybrid BM25/TF-IDF + OpenAI adaptive routing candidate matchmaking |
