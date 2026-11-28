@@ -13,11 +13,11 @@
 <img src="https://img.shields.io/github/followers/adityasingh300?label=Followers&style=for-the-badge&color=f472b6"/>
 &nbsp;
 <a href="https://aditya-kumar-portfolios.netlify.app/">
-  <img src="https://img.shields.io/badge/Portfolio-Live_Site-be185d?style=for-the-badge&logo=netlify&logoColor=fbcfe8"/>
+  <img src="https://img.shields.io/badge/Portfolio-Live_Site-be185d?style=for-the-badge&logo=netlify&logoColor=00C7B7"/>
 </a>
 &nbsp;
 <a href="https://www.linkedin.com/in/aditya-kumar6/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-1e293b?style=for-the-badge&logo=linkedin&logoColor=f9a8d4"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-1e293b?style=for-the-badge&logo=linkedin"/>
 </a>
 
 </div>
@@ -129,9 +129,9 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 </td>
 <td width="50%" valign="top">
 
-### 🧠 22+ Open-Source Projects & Multi-Agent RAG
+### 🧠 23+ Open-Source Projects & Multi-Agent RAG
 - Engineered **Multi-Agent Financial RAG**, **AI Research Assistant (4-Agent LangGraph)**, **Resume Screening RAG (RAG Fusion + RRF)**, **DocChatAI**, and **AI YouTube Assistant**.
-- Built enterprise **Java 21 Spring Boot + Kafka** microservices, **Laravel + React** FormCraft AI, **Flutter** FinTech/automation apps, and **Next.js / MERN** platforms.
+- Built enterprise **Java 21 Spring Boot + Kafka** microservices, **Laravel + React** FormCraft AI, **Flutter** FinTech/automation apps, **ElectroRec AI / ShopSense AI** recommenders, and **Next.js / MERN** platforms.
 
 </td>
 </tr>
@@ -144,31 +144,35 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 <div align="center">
 
 <a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/7d7kuxqz">
-  <img src="https://img.shields.io/badge/Microsoft_Learn-Power_BI_UX_%26_Analytics-be185d?style=for-the-badge&logo=microsoft&logoColor=fbcfe8"/>
+  <img src="https://img.shields.io/badge/Microsoft_Learn-Power_BI_Report_UX-be185d?style=for-the-badge"/>
+</a>
+&nbsp;
+<a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/h2h7tpl8">
+  <img src="https://img.shields.io/badge/Microsoft_Learn-Power_BI_Analytics-4a1d36?style=for-the-badge"/>
 </a>
 &nbsp;
 <a href="https://learn.microsoft.com/en-in/users/adityakumar-8885/achievements/print/8vph8yhw">
-  <img src="https://img.shields.io/badge/Microsoft_Learn-SQL_Database_Objects-1e293b?style=for-the-badge&logo=microsoftsqlserver&logoColor=f9a8d4"/>
-</a>
-&nbsp;
-<a href="https://aditya-kumar-portfolios.netlify.app/#credentials">
-  <img src="https://img.shields.io/badge/EY_%26_Microsoft-AI_Skills_Passport-831843?style=for-the-badge&logo=credly&logoColor=fbcfe8"/>
+  <img src="https://img.shields.io/badge/Microsoft_Learn-SQL_Database_Objects-1e293b?style=for-the-badge"/>
 </a>
 <br/>
+<a href="https://aditya-kumar-portfolios.netlify.app/#credentials">
+  <img src="https://img.shields.io/badge/EY_%26_Microsoft-AI_Skills_Passport-831843?style=for-the-badge&logo=credly"/>
+</a>
+&nbsp;
 <a href="https://www.theforage.com/verify?code=8FT3SaY4Bw3QSX7FA">
-  <img src="https://img.shields.io/badge/Walmart_Global_Tech-Advanced_SWE_Sim-1e293b?style=for-the-badge&logo=walmart&logoColor=f9a8d4"/>
+  <img src="https://img.shields.io/badge/Walmart_Global_Tech-Advanced_SWE_Sim-1e293b?style=for-the-badge"/>
 </a>
 &nbsp;
 <a href="https://www.theforage.com/verify?code=NpoEP6r7DfdTAHvRX">
-  <img src="https://img.shields.io/badge/Commonwealth_Bank-SWE_Simulation-be185d?style=for-the-badge&logo=gnubash&logoColor=fbcfe8"/>
+  <img src="https://img.shields.io/badge/Commonwealth_Bank-SWE_Simulation-be185d?style=for-the-badge&logo=gnubash"/>
 </a>
 &nbsp;
 <a href="https://www.theforage.com/verify?code=tetF4vE3YfYhu3ZTG">
-  <img src="https://img.shields.io/badge/TATA-GenAI_Data_Analytics-4a1d36?style=for-the-badge&logo=tata&logoColor=fbcfe8"/>
+  <img src="https://img.shields.io/badge/TATA-GenAI_Data_Analytics-4a1d36?style=for-the-badge&logo=tata"/>
 </a>
 &nbsp;
 <a href="https://www.theforage.com/verify?code=dL7gXmvdMsbgc2Bef">
-  <img src="https://img.shields.io/badge/Deloitte-Data_%26_Tech_Simulations-1e293b?style=for-the-badge&logo=pandas&logoColor=f9a8d4"/>
+  <img src="https://img.shields.io/badge/Deloitte-Data_%26_Tech_Simulations-1e293b?style=for-the-badge&logo=pandas"/>
 </a>
 
 </div>
@@ -177,7 +181,7 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 
 ---
 
-## 📌 Featured Projects (23 Repositories)
+## 📌 Featured Projects (23+ Repositories)
 
 | Project | Stack | Highlights |
 |---------|-------|------------|
@@ -186,11 +190,16 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 | [**AI Research Assistant**](https://github.com/adityasingh300/AI-Research-Assistant) | `Python` · `Starlette` · `Next.js 15` · `LangGraph` | 4-agent RAG pipeline (Research, Summarizer, Critic, Editor) + SQLite memory |
 | [**Financial RAG System**](https://github.com/adityasingh300/financial-rag-system) | `Python` · `Starlette` · `React 19` · `SQLite` | Multi-agent filing analyzer with telemetry, Langfuse & offline RAG fallback |
 | [**Resume Screening RAG**](https://github.com/adityasingh300/Resume-Screening-RAG-Pipeline) | `Python` · `RAG Fusion` · `RRF` · `FAISS` | Hybrid BM25/TF-IDF + OpenAI adaptive routing candidate matchmaking |
+| [**DocChatAI**](https://github.com/adityasingh300/DocChatAI) | `Python` · `BM25 + RRF` · `Gemini` · `Streamlit` | Multi-format Hybrid RAG document Q&A over PDF/DOCX/MD/CSV with offline synthesis |
+| [**AI YouTube Assistant**](https://github.com/adityasingh300/AI-YouTube-Assistant) | `Python` · `BM25 + RRF` · `Gemini` · `Streamlit` | Timestamped YouTube video intelligence & Q&A with clickable `[MM:SS]` citations |
 | [**Monza Holidays**](https://github.com/adityasingh300/monza-holidays) · ([Live](https://manzaholidays.netlify.app/)) | `React 19` · `Node.js` · `MongoDB` · `Gemini` | Travel booking platform with Leaflet maps, UPI QR checkout & Mia AI expert |
 | [**Transactional Fraud Detection**](https://github.com/adityasingh300/Transactional-Fraud-Detection-Analysis) · ([Live](https://transactional-fraud-detection-analysis.streamlit.app/)) | `Python` · `SQLite` · `Power BI` · `Streamlit` | 284K+ credit card transactions audited with 35+ DAX measures & 10/10 tests |
+| [**ElectroRec AI**](https://github.com/adityasingh300/Ecommerce-product-recommendation-system) | `Python` · `SciPy SVD` · `scikit-learn` · `Streamlit` | E-commerce recommender benchmarking Popularity, Cosine CF & Sparse SVD rankers |
+| [**ShopSense AI**](https://github.com/adityasingh300/Ecommerce-Recommender) | `Python` · `PyTorch` · `Starlette` · `TF-IDF` | Multi-modal neural fusion & hybrid product recommender with live feedback APIs |
 | [**Airline Booking Microservices**](https://github.com/adityasingh300/Airline_Booking_Reservation_System) | `Java 21` · `Spring Boot 3` · `Kafka` · `Docker` | Event-driven multi-service flight & seat reservation architecture |
 | [**FormCraft AI**](https://github.com/adityasingh300/AI-Powered-Form-Builder) | `Laravel` · `React 18` · `Inertia` · `Gemini` | Natural-language & Word/Excel form builder with versioning & webhooks |
 | [**ConvoSphere**](https://github.com/adityasingh300/Convo-Sphere) | `Java 17` · `Firebase` · `Node.js` · `SSE` | Material 3 Android chat app + real-time SSE web workspace with ConvoBot AI |
+| [**Chatter**](https://github.com/adityasingh300/Chatter) | `Node.js 24 / Bun` · `WebSockets` · `SQLite` | Real-time RFC 6455 multi-channel chat app with live search & interactive bots |
 | [**JobPilotAI**](https://github.com/adityasingh300/JobPilotAI) | `Java 21` · `JavaFX` · `SQLite` · `Playwright` | Desktop AI career copilot with match scoring, Excel/DOCX reports & JUnit 5 |
 
 ---
@@ -201,34 +210,44 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python&logoColor=f9a8d4)
-![Java](https://img.shields.io/badge/Java_21-1e293b?style=for-the-badge&logo=openjdk&logoColor=fbcfe8)
-![Dart](https://img.shields.io/badge/Dart-1e293b?style=for-the-badge&logo=dart&logoColor=f472b6)
-![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=for-the-badge&logo=typescript&logoColor=f9a8d4)
-![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=for-the-badge&logo=javascript&logoColor=fbcfe8)
-![SQL](https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=mysql&logoColor=f472b6)
-![PHP](https://img.shields.io/badge/PHP_8-1e293b?style=for-the-badge&logo=php&logoColor=f9a8d4)
+![Python](https://img.shields.io/badge/Python-1e293b?style=for-the-badge&logo=python)
+![Java](https://img.shields.io/badge/Java_21-1e293b?style=for-the-badge&logo=openjdk)
+![Dart](https://img.shields.io/badge/Dart-1e293b?style=for-the-badge&logo=dart&logoColor=40C4FF)
+![TypeScript](https://img.shields.io/badge/TypeScript-1e293b?style=for-the-badge&logo=typescript)
+![JavaScript](https://img.shields.io/badge/JavaScript-1e293b?style=for-the-badge&logo=javascript)
+![SQL](https://img.shields.io/badge/SQL-1e293b?style=for-the-badge&logo=mysql)
+![PHP](https://img.shields.io/badge/PHP_8-1e293b?style=for-the-badge&logo=php)
 
 **AI / ML & GenAI**
 
-![PyTorch](https://img.shields.io/badge/PyTorch-4a1d36?style=for-the-badge&logo=pytorch&logoColor=fbcfe8)
-![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-4a1d36?style=for-the-badge&logo=tensorflow&logoColor=f9a8d4)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-4a1d36?style=for-the-badge&logo=google&logoColor=fbcfe8)
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-4a1d36?style=for-the-badge&logo=scikitlearn&logoColor=f9a8d4)
-![LangGraph](https://img.shields.io/badge/LangGraph_%26_RAG-4a1d36?style=for-the-badge&logo=langchain&logoColor=fbcfe8)
-![Gemini](https://img.shields.io/badge/Gemini_%26_OpenAI-4a1d36?style=for-the-badge&logo=googlegemini&logoColor=f9a8d4)
-![Streamlit](https://img.shields.io/badge/Streamlit-4a1d36?style=for-the-badge&logo=streamlit&logoColor=fbcfe8)
+![PyTorch](https://img.shields.io/badge/PyTorch-4a1d36?style=for-the-badge&logo=pytorch)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-4a1d36?style=for-the-badge&logo=tensorflow)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-4a1d36?style=for-the-badge&logo=google)
+![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-4a1d36?style=for-the-badge&logo=scikitlearn)
+![LangGraph](https://img.shields.io/badge/LangGraph_%26_RAG-4a1d36?style=for-the-badge&logo=langchain)
+![Gemini](https://img.shields.io/badge/Gemini_%26_OpenAI-4a1d36?style=for-the-badge&logo=googlegemini)
+![Streamlit](https://img.shields.io/badge/Streamlit-4a1d36?style=for-the-badge&logo=streamlit)
 
 **Frontend, Mobile & Backend**
 
-![React](https://img.shields.io/badge/React_19-312e81?style=for-the-badge&logo=react&logoColor=f9a8d4)
-![Next.js](https://img.shields.io/badge/Next.js_15-312e81?style=for-the-badge&logo=nextdotjs&logoColor=fbcfe8)
-![Flutter](https://img.shields.io/badge/Flutter-312e81?style=for-the-badge&logo=flutter&logoColor=f9a8d4)
-![Android](https://img.shields.io/badge/Android_SDK-312e81?style=for-the-badge&logo=android&logoColor=f9a8d4)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-312e81?style=for-the-badge&logo=springboot&logoColor=fbcfe8)
-![Node.js](https://img.shields.io/badge/Node.js-312e81?style=for-the-badge&logo=nodedotjs&logoColor=f9a8d4)
-![FastAPI](https://img.shields.io/badge/Starlette_%2F_FastAPI-312e81?style=for-the-badge&logo=fastapi&logoColor=fbcfe8)
-![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-312e81?style=for-the-badge&logo=apachekafka&logoColor=f9a8d4)
+![React](https://img.shields.io/badge/React_19-312e81?style=for-the-badge&logo=react)
+![Next.js](https://img.shields.io/badge/Next.js_15-312e81?style=for-the-badge&logo=nextdotjs)
+![Flutter](https://img.shields.io/badge/Flutter-312e81?style=for-the-badge&logo=flutter&logoColor=54C5F8)
+![Android](https://img.shields.io/badge/Android_SDK-312e81?style=for-the-badge&logo=android)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot_3-312e81?style=for-the-badge&logo=springboot)
+![Node.js](https://img.shields.io/badge/Node.js-312e81?style=for-the-badge&logo=nodedotjs)
+![FastAPI](https://img.shields.io/badge/Starlette_%2F_FastAPI-312e81?style=for-the-badge&logo=fastapi)
+![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-312e81?style=for-the-badge&logo=apachekafka)
+
+**Databases, UI & DevOps**
+
+![MongoDB](https://img.shields.io/badge/MongoDB-1e293b?style=for-the-badge&logo=mongodb)
+![SQLite](https://img.shields.io/badge/SQLite-1e293b?style=for-the-badge&logo=sqlite&logoColor=44A5E2)
+![Firebase](https://img.shields.io/badge/Firebase-1e293b?style=for-the-badge&logo=firebase&logoColor=FFCA28)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1e293b?style=for-the-badge&logo=tailwindcss)
+![Laravel](https://img.shields.io/badge/Laravel-1e293b?style=for-the-badge&logo=laravel)
+![Docker](https://img.shields.io/badge/Docker-1e293b?style=for-the-badge&logo=docker)
+![Git](https://img.shields.io/badge/Git-1e293b?style=for-the-badge&logo=git)
 
 </div>
 
