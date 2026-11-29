@@ -47,7 +47,7 @@
 
 ### 💼 Professional Profiles
 - **Portfolio Website:** [aditya-kumar-portfolios.netlify.app](https://aditya-kumar-portfolios.netlify.app/)
-- **GitHub (23+ Projects):** [github.com/adityasingh300](https://github.com/adityasingh300)
+- **GitHub (24+ Projects):** [github.com/adityasingh300](https://github.com/adityasingh300)
 - **LinkedIn:** [linkedin.com/in/aditya-kumar6](https://www.linkedin.com/in/aditya-kumar6/)
 - **Microsoft Learn Profile:** [learn.microsoft.com/en-in/users/adityakumar-8885](https://learn.microsoft.com/en-in/users/adityakumar-8885/)
 
@@ -59,6 +59,7 @@
 - **Monza Holidays (Live Web App):** [manzaholidays.netlify.app](https://manzaholidays.netlify.app/)
 - **CreditRisk AI — Loan Default Risk:** [loan-default-risk-predictions.streamlit.app](https://loan-default-risk-predictions.streamlit.app/)
 - **Fraud Detection Dashboard:** [transactional-fraud-detection-analysis.streamlit.app](https://transactional-fraud-detection-analysis.streamlit.app/)
+- **Customer Segmentation & CLV:** [customer-segmentation-lifetime-value.streamlit.app](https://customer-segmentation-lifetime-value.streamlit.app/)
 - **Direct Email:** [singh.adityakumar8318@gmail.com](mailto:singh.adityakumar8318@gmail.com) · **Phone:** `+91-8318384419`
 
 </td>
@@ -129,9 +130,9 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 </td>
 <td width="50%" valign="top">
 
-### 🧠 23+ Open-Source Projects & Multi-Agent RAG
+### 🧠 24+ Open-Source Projects & Multi-Agent RAG
 - Engineered **Multi-Agent Financial RAG**, **AI Research Assistant (4-Agent LangGraph)**, **Resume Screening RAG (RAG Fusion + RRF)**, **DocChatAI**, and **AI YouTube Assistant**.
-- Built enterprise **Java 21 Spring Boot + Kafka** microservices, **Laravel + React** FormCraft AI, **Flutter** FinTech/automation apps, **ElectroRec AI / ShopSense AI** recommenders, and **Next.js / MERN** platforms.
+- Built enterprise **Java 21 Spring Boot + Kafka** microservices, **Laravel + React** FormCraft AI, **Flutter** FinTech/automation apps, **Customer Segmentation & CLV**, **ElectroRec AI / ShopSense AI** recommenders, and **Next.js / MERN** platforms.
 
 </td>
 </tr>
@@ -181,12 +182,13 @@ seeking:      "Full-time AI/ML, Full-Stack, Data/BI & SDE roles"
 
 ---
 
-## 📌 Featured Projects (23+ Repositories)
+## 📌 Featured Projects (24+ Repositories)
 
 | Project | Stack | Highlights |
 |---------|-------|------------|
 | [**ISLens**](https://github.com/adityasingh300/ISLens) · ([Play Store](https://play.google.com/store/apps/details?id=com.islvision.islens)) | `Android` · `TFLite` · `MediaPipe` · `LSTM` | Real-time 26-sign ISL recognition, 58-language TTS & Companion Web Studio |
 | [**CreditRisk AI — Loan Default Risk**](https://github.com/adityasingh300/loan-default-risk-prediction) · ([Live](https://loan-default-risk-predictions.streamlit.app/)) | `Python` · `SQLite` · `scikit-learn` · `Streamlit` | 36.3K LendingClub loans, calibrated risk scoring, 8-page dashboard & 25/25 tests |
+| [**Customer Segmentation & CLV**](https://github.com/adityasingh300/Customer-Segmentation-and-Lifetime-Value) · ([Live](https://customer-segmentation-lifetime-value.streamlit.app/)) | `Python` · `K-Means` · `BG/NBD` · `Power BI` · `Streamlit` | 541K retail lines, RFM clustering, £9.07M 365d CLV forecast, 6-page app & PBIX |
 | [**AI Research Assistant**](https://github.com/adityasingh300/AI-Research-Assistant) | `Python` · `Starlette` · `Next.js 15` · `LangGraph` | 4-agent RAG pipeline (Research, Summarizer, Critic, Editor) + SQLite memory |
 | [**Financial RAG System**](https://github.com/adityasingh300/financial-rag-system) | `Python` · `Starlette` · `React 19` · `SQLite` | Multi-agent filing analyzer with telemetry, Langfuse & offline RAG fallback |
 | [**Resume Screening RAG**](https://github.com/adityasingh300/Resume-Screening-RAG-Pipeline) | `Python` · `RAG Fusion` · `RRF` · `FAISS` | Hybrid BM25/TF-IDF + OpenAI adaptive routing candidate matchmaking |
